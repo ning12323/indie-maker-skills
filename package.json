@@ -1,0 +1,34 @@
+{
+  "name": "indie-maker-skills",
+  "version": "0.1.2",
+  "description": "Agent Skills for solo indie makers: idea → build → ship → grow (Cursor / Claude Code / Codex)",
+  "keywords": [
+    "agent-skills",
+    "cursor",
+    "claude-code",
+    "indie-developer",
+    "ai-coding",
+    "saas"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/ning12323/indie-maker-skills.git"
+  },
+  "bin": {
+    "indie-maker-skills": "./bin/install.js"
+  },
+  "files": [
+    "skills",
+    "install.sh",
+    "install.ps1",
+    "bin"
+  ],
+  "scripts": {
+    "install:cursor": "node bin/install.js --cursor",
+    "install:claude": "node bin/install.js --claude",
+    "install:agents": "node bin/install.js --agents",
+    "install:all": "node bin/install.js --all",
+    "verify": "node bin/verify-install.js"
+  }
+}
